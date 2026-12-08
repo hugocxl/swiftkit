@@ -170,7 +170,8 @@ where Format.FormatInput == Double, Format.FormatOutput == String {
                     title: title, value: current, range: range, step: dragStep,
                     detent: SliderMath.detent(detent, in: range),
                     onBegin: { onEditingChanged(true) },
-                    onChange: setLive,
+                    // A closure, not the method: Swift 6.3 (Xcode 26) crashes reabstracting it.
+                    onChange: { setLive($0) },
                     onEnd: { start in
                         onEditingChanged(false)
                         finish(from: start)
@@ -192,7 +193,7 @@ where Format.FormatInput == Double, Format.FormatOutput == String {
                 }
                 NumberField(
                     title: title, prefix: nil,
-                    value: Binding(get: { current }, set: setLive),
+                    value: Binding(get: { current }, set: { setLive($0) }),
                     range: range, step: keyStep, format: format,
                     onEditingChanged: onEditingChanged,
                     onCommit: { value in
