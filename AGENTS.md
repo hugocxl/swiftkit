@@ -1,6 +1,6 @@
-# SwiftUI Kit
+# SwiftKit
 
-`SwiftUIKit`: the shared components of the sidebars and inspector columns in Hugo's apps
+`SwiftKit`: the shared components of the sidebars and inspector columns in Hugo's apps
 (Filmatte, Screencap, SuperRoutine, and the next ones). Stock SwiftUI, no dependencies, macOS 26
 and iOS 26. The Mac is the only consumer today; iOS and iPadOS must keep building and look right.
 
@@ -19,21 +19,21 @@ at with `scripts/snapshot.sh` in light and dark. Quit the gallery you opened.
 
 ## Layout
 
-- `Sources/SwiftUIKit/Foundations`: `Spacing`, `Radius`, `Stroke`, `Opacity`, `ColumnWidth`,
+- `Sources/SwiftKit/Foundations`: `Spacing`, `Radius`, `Stroke`, `Opacity`, `ColumnWidth`,
   `HitArea` (Metrics.swift); `InspectorMetrics`, `FieldMetrics` (the control grid),
   `SidebarMetrics`, `IndicatorMetrics`; field fills and strokes by state (FieldStyle.swift:
   `FieldColors`, `GlyphEmphasis`, `FieldVariant`, `.fieldBackground`); shared treatments in
   Interaction.swift (`glyphTile`, `pictureTile`, `hoverHighlight`, `hitTarget`); text roles and the glyph styles `controlGlyph()`/`chevronGlyph()`
   (Typography.swift); `Color.ink` and optional-tint resolution (ColorRoles.swift); `ProgressValue`.
-- `Sources/SwiftUIKit/Platform`: the only place with `#if os(...)` (PlatformStyles.swift).
+- `Sources/SwiftKit/Platform`: the only place with `#if os(...)` (PlatformStyles.swift).
   Components call these and stay platform-free.
-- `Sources/SwiftUIKit/Inspector`: form style, sections, rows, facts, item rows, status, bars.
-- `Sources/SwiftUIKit/Controls`: the field grid (`FieldGrid`, `FieldRow`, `FieldPrefix`) and its
+- `Sources/SwiftKit/Inspector`: form style, sections, rows, facts, item rows, status, bars.
+- `Sources/SwiftKit/Controls`: the field grid (`FieldGrid`, `FieldRow`, `FieldPrefix`) and its
   controls: `NumberField`, `TextValueField`, `DropdownField`, `IconButton`, `IconToggle`,
   `IconActionGroup`, `IconSegmentedControl`, `AlignmentGrid`, `ConstraintsBox`, `SliderField`,
   `ColorField`, `ColorSwatches`, `SwatchGrid` (pictures, or glyphs via `systemImage:`),
   `GalleryButton`, `FieldCheckboxToggleStyle`, `.buttonStyle(.field)`.
-- `Sources/SwiftUIKit/Sidebar`: rows and headers for a `List(.sidebar)`; `Indicators`: read-only marks.
+- `Sources/SwiftKit/Sidebar`: rows and headers for a `List(.sidebar)`; `Indicators`: read-only marks.
 - `Examples/Gallery`: an entry per public component; compositions rebuild the apps' real panels.
 
 ## Why & Invariants

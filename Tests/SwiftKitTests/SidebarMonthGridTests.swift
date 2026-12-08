@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import SwiftUIKit
+@testable import SwiftKit
 
 /// The month grid's date math: whole weeks from the month's first to its last, starting on the
 /// calendar's first weekday, never a week entirely outside the month.

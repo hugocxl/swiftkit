@@ -1,5 +1,5 @@
 import SwiftUI
-import SwiftUIKit
+import SwiftKit
 
 // Pages for the indicators: every mark at 0, 0.35 and 1, plus out-of-range values to show they
 // clamp, then tints, right to left and real rows, in flat InspectorSections.

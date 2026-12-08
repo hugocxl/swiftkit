@@ -1,7 +1,7 @@
 import Foundation
 import SwiftUI
 import Testing
-@testable import SwiftUIKit
+@testable import SwiftKit
 
 private let english = Locale(identifier: "en_US")
 

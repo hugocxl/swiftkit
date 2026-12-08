@@ -1,5 +1,5 @@
 import SwiftUI
-import SwiftUIKit
+import SwiftKit
 
 /// Inspector elements and compositions. Owned by the inspector family.
 enum InspectorGallery {

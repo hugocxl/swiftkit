@@ -7,7 +7,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT="${1:?output png required}"; shift
 if [ "${SKIP_BUILD:-0}" = 1 ]; then APP="$("$ROOT/scripts/bundle-gallery.sh" --skip-build)"; else APP="$("$ROOT/scripts/bundle-gallery.sh")"; fi
 IDFILE="$(mktemp -t swiftuikit-window)"; rm -f "$IDFILE"
-"$APP/Contents/MacOS/SwiftUIKitGallery" --window-id-file "$IDFILE" "$@" -ApplePersistenceIgnoreState YES >/dev/null 2>&1 &
+"$APP/Contents/MacOS/SwiftKitGallery" --window-id-file "$IDFILE" "$@" -ApplePersistenceIgnoreState YES >/dev/null 2>&1 &
 PID=$!
 for _ in $(seq 1 50); do [ -s "$IDFILE" ] && break; sleep 0.2; done
 WID="$(cat "$IDFILE" 2>/dev/null || echo 0)"

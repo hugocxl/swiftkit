@@ -3,20 +3,20 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
-source "$ROOT/scripts/worktree.sh" com.hugocxl.swiftuikit.gallery "SwiftUI Kit Gallery"
-if [ "${1:-}" != --skip-build ]; then swift build --product SwiftUIKitGallery >&2; fi
+source "$ROOT/scripts/worktree.sh" com.hugocxl.swiftuikit.gallery "SwiftKit Gallery"
+if [ "${1:-}" != --skip-build ]; then swift build --product SwiftKitGallery >&2; fi
 BIN="$(swift build --show-bin-path)"
 APP="$ROOT/build/${WT_APP_NAME}.app"
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
-cp "$BIN/SwiftUIKitGallery" "$APP/Contents/MacOS/SwiftUIKitGallery"
+cp "$BIN/SwiftKitGallery" "$APP/Contents/MacOS/SwiftKitGallery"
 cat > "$APP/Contents/Info.plist" <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
 <key>CFBundleIdentifier</key><string>${WT_BUNDLE_ID}</string>
 <key>CFBundleName</key><string>${WT_APP_NAME}</string>
-<key>CFBundleExecutable</key><string>SwiftUIKitGallery</string>
+<key>CFBundleExecutable</key><string>SwiftKitGallery</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleShortVersionString</key><string>0.1.0</string>
 <key>CFBundleVersion</key><string>$(git rev-list --count HEAD 2>/dev/null || echo 1)</string>

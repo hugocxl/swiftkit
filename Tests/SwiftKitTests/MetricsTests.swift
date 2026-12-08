@@ -1,5 +1,5 @@
 import Testing
-@testable import SwiftUIKit
+@testable import SwiftKit
 
 @Test func hitAreasAreAtLeastAFieldsPrefixWide() {
     #expect(HitArea.minimum >= FieldMetrics.prefixWidth)

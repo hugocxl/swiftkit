@@ -2,15 +2,15 @@
 import PackageDescription
 
 let package = Package(
-    name: "swiftui-kit",
+    name: "swiftkit",
     platforms: [.macOS(.v26), .iOS(.v26)],
     products: [
-        .library(name: "SwiftUIKit", targets: ["SwiftUIKit"]),
-        .executable(name: "SwiftUIKitGallery", targets: ["SwiftUIKitGallery"]),
+        .library(name: "SwiftKit", targets: ["SwiftKit"]),
+        .executable(name: "SwiftKitGallery", targets: ["SwiftKitGallery"]),
     ],
     targets: [
-        .target(name: "SwiftUIKit"),
-        .executableTarget(name: "SwiftUIKitGallery", dependencies: ["SwiftUIKit"], path: "Examples/Gallery"),
-        .testTarget(name: "SwiftUIKitTests", dependencies: ["SwiftUIKit"]),
+        .target(name: "SwiftKit"),
+        .executableTarget(name: "SwiftKitGallery", dependencies: ["SwiftKit"], path: "Examples/Gallery"),
+        .testTarget(name: "SwiftKitTests", dependencies: ["SwiftKit"]),
     ]
 )

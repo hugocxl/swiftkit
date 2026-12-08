@@ -1,14 +1,14 @@
-# SwiftUI Kit
+# SwiftKit
 
 The components of the sidebars and inspector columns in my Mac apps, in one Swift package.
 Stock SwiftUI, no dependencies, macOS 26 and iOS 26.
 
 ```swift
-.package(url: "https://github.com/hugocxl/swiftui-kit.git", from: "0.1.0")
+.package(url: "https://github.com/hugocxl/swiftkit.git", from: "0.2.0")
 ```
 
 ```swift
-import SwiftUIKit
+import SwiftKit
 
 Form {
     InspectorSection("Position") {

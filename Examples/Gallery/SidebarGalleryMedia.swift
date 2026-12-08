@@ -1,5 +1,5 @@
 import SwiftUI
-import SwiftUIKit
+import SwiftKit
 
 // Filmatte's media sidebar and Screencap's element browser, rebuilt from the kit.
 

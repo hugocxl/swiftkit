@@ -1,5 +1,5 @@
 import SwiftUI
-import SwiftUIKit
+import SwiftKit
 
 /// The text styles: the scale every component draws its text with.
 enum TypographyGallery {

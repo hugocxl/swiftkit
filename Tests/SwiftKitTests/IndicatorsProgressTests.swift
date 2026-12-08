@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import SwiftUIKit
+@testable import SwiftKit
 
 /// Clamping and formatting every progress mark shares.
 struct IndicatorsProgressTests {

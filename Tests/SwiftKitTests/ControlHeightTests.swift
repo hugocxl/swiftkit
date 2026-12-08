@@ -2,7 +2,7 @@
 import AppKit
 import SwiftUI
 import Testing
-@testable import SwiftUIKit
+@testable import SwiftKit
 
 /// Every control on the grid is one field high, laid out for real: a drift in a control's
 /// padding, font or frame shows here before it shows in a panel. Multi-row controls are whole

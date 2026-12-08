@@ -1,5 +1,5 @@
 import SwiftUI
-import SwiftUIKit
+import SwiftKit
 
 /// Where an entry sits in the gallery's sidebar.
 enum GallerySection: String, CaseIterable, Identifiable {

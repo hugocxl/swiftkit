@@ -1,8 +1,8 @@
 import AppKit
 import SwiftUI
-import SwiftUIKit
+import SwiftKit
 
-/// The gallery: every element and composition of SwiftUIKit, to judge them by eye.
+/// The gallery: every element and composition of SwiftKit, to judge them by eye.
 ///
 /// Arguments (for scripts and agents):
 ///   --entry <id>          select an entry in the catalog
@@ -17,7 +17,7 @@ struct GalleryApp: App {
     @NSApplicationDelegateAdaptor(GalleryAppDelegate.self) private var delegate
 
     var body: some Scene {
-        Window("SwiftUI Kit Gallery", id: "catalog") {
+        Window("SwiftKit Gallery", id: "catalog") {
             CatalogView(initialEntry: LaunchOptions.current.entry)
                 .modifier(AppearanceModifier())
         }

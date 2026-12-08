@@ -1,5 +1,5 @@
 import SwiftUI
-import SwiftUIKit
+import SwiftKit
 
 // Placeholder data for the sidebar family's pages and compositions: system colors, gradients
 // and SF Symbols only.

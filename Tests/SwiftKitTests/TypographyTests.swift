@@ -1,6 +1,6 @@
 import SwiftUI
 import Testing
-@testable import SwiftUIKit
+@testable import SwiftKit
 
 @Test func textRolesNeverExceedSemibold() {
     #expect(TextRole.allCases.count == 5)

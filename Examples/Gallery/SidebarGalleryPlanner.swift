@@ -1,5 +1,5 @@
 import SwiftUI
-import SwiftUIKit
+import SwiftKit
 
 // SuperRoutine's Mac window rebuilt from the kit, like Mail: navigation sidebar, the Today
 // column, the plan in the detail, and the Analyze inspector.

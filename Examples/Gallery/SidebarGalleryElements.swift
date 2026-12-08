@@ -1,5 +1,5 @@
 import SwiftUI
-@_spi(Preview) import SwiftUIKit
+@_spi(Preview) import SwiftKit
 
 // Pages for the sidebar elements. Rows are shown inside a real `List(.sidebar)` with a
 // selection, so the system's row height, header style and selection highlight are visible, and in

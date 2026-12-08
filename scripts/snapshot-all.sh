@@ -7,7 +7,7 @@ DIR="${1:?output directory required}"
 mkdir -p "$DIR"
 APP="$("$ROOT/scripts/bundle-gallery.sh")"
 SIZE="--window-size 1500x1050"
-"$APP/Contents/MacOS/SwiftUIKitGallery" --list | while read -r id kind; do
+"$APP/Contents/MacOS/SwiftKitGallery" --list | while read -r id kind; do
     if [ "$kind" = composition ]; then
         for a in dark light; do
             SKIP_BUILD=1 "$ROOT/scripts/snapshot.sh" "$DIR/$id-window-$a.png" --composition "$id" --appearance "$a" $SIZE >/dev/null 2>&1 || echo "failed $id $a" >&2

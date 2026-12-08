@@ -11,7 +11,7 @@ swift build --build-tests -Xswiftc -warnings-as-errors > build/validation/build.
 echo "tests"
 swift test --skip-build > build/validation/test.log 2>&1 || { tail -100 build/validation/test.log; exit 1; }
 echo "iOS build"
-xcodebuild build -scheme SwiftUIKit -destination 'generic/platform=iOS Simulator' \
+xcodebuild build -scheme SwiftKit -destination 'generic/platform=iOS Simulator' \
     -derivedDataPath build/ios SWIFT_TREAT_WARNINGS_AS_ERRORS=YES -quiet > build/validation/ios.log 2>&1 \
     || { grep -E "error|warning" build/validation/ios.log | head -60; exit 1; }
 echo "gallery bundle"

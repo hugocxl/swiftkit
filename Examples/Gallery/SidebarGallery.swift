@@ -1,5 +1,5 @@
 import SwiftUI
-import SwiftUIKit
+import SwiftKit
 
 /// Sidebar elements, indicators and compositions. Owned by the sidebar family.
 enum SidebarGallery {

@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: swiftui-kit-release
+  group: swiftkit-release
   cancel-in-progress: false
 
 jobs:
@@ -20,5 +20,5 @@ jobs:
       actions: write
     uses: hugocxl/workflows/.github/workflows/reusable-release-tag.yml@baee73ee3a484d656d1b270ae134c43f13990408 # main, 2026-12-04
     with:
-      app-name: SwiftUIKit
+      app-name: SwiftKit
     secrets: inherit

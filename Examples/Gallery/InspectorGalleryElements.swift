@@ -1,5 +1,5 @@
 import SwiftUI
-@_spi(Preview) import SwiftUIKit
+@_spi(Preview) import SwiftKit
 
 extension InspectorGallery {
     @MainActor static var elements: [GalleryEntry] {

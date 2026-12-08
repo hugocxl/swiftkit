@@ -1,5 +1,5 @@
 import SwiftUI
-import SwiftUIKit
+import SwiftKit
 
 /// The catalog window: entries by section in the sidebar, the selected entry's specimens in the
 /// detail. The toolbar sets the appearance and the column width specimens are drawn at.

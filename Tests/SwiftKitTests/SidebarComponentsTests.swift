@@ -1,6 +1,6 @@
 import SwiftUI
 import Testing
-@testable import SwiftUIKit
+@testable import SwiftKit
 
 /// The check's color on a filled tint: one rule for every hue, a deep shade of the fill.
 struct SidebarGlyphContrastTests {
